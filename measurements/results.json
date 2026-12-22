@@ -1,6 +1,8 @@
 {
  "without": {
   "passed": 0,
+  "format_passed": 0,
+  "content_passed": 5,
   "total": 5,
   "failures": {
    "01_price_quote": [
@@ -25,6 +27,8 @@
  },
  "with": {
   "passed": 5,
+  "format_passed": 5,
+  "content_passed": 5,
   "total": 5,
   "failures": {
    "01_price_quote": [],
