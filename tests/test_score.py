@@ -93,6 +93,8 @@ class PublishedNumbers(unittest.TestCase):
                 cells = [c.strip().strip("*") for c in line.split("|")[3:5]]
                 self.assertEqual(cells, [f"{scores[m][key]}/{scores[m]['total']}" for m in ("without", "with")], line)
 
+
+class Headline(unittest.TestCase):
     def test_headline_states_the_baseline_condition(self):
         for page in ("README.md", "docs/pages/index.html"):
             text = (ROOT / page).read_text(encoding="utf-8")
