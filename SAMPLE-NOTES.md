@@ -37,12 +37,13 @@ The other cases cover a delay (bad news first), a complaint (no refund promised)
 
 ## Verify
 
-    python samples/s1_claude_skill/check.py
+    python3 check.py
 
 Checks the frontmatter, that all five examples have input, expected and output files, and that each output follows the skill's own rules (sign-off, length, subject line only for email, no emoji, no price that is not in the notes).
 
 ## Honest limits
 
+- In live runs on 2026-10-14 (saved in `measurements/`), the skill's effect was on format: 5 of 5 replies used the exact sign-off and subject rule, against 0 of 5 with a plain prompt that did not mention them. The content checks passed 5 of 5 both ways.
 - The check script tests the skill file and the hand-written examples. It does not prove how Claude will behave on your messages; try it on a few real ones and adjust the voice rules.
 - The owner reads and sends every reply. The skill drafts; it does not send.
 - Your version needs your real voice: I would start from 5 to 10 of your past replies.

@@ -1,5 +1,7 @@
 {
  "passed": 5,
+ "format_passed": 5,
+ "content_passed": 5,
  "total": 5,
  "failures": {
   "01": [],

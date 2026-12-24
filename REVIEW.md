@@ -13,4 +13,5 @@
 
 ## Tests that must pass
 - `python3 check.py` (CI step "Static skill checks"). Run on 2026-10-21: 5/5 checks passed.
-- `python3 measurements/score.py` (CI step "Score shop-reply"). Run on 2026-10-21: without 0/5, with 5/5.
+- `python3 measurements/score.py` (CI step "Score shop-reply"). Format rules: without 0/5, with 5/5. Content rules: 5/5 both.
+- `python3 -m unittest tests.test_score -q`: the scorers, and the README table against the saved outputs.
